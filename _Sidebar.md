@@ -1,7 +1,7 @@
 ## 庙号汇总库
 
-[大妈](dama)
-[Yixuan](Yixuan)
-[Az](Az)
-[深深](DoubleShen)
-[玫瑰](rose)
+1. [大妈](dama)  
+2. [Yixuan](Yixuan)  
+3. [Az](Az)  
+4. [深深](DoubleShen)  
+5. [玫瑰](rose)  
